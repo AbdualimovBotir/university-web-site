@@ -1,0 +1,11 @@
+[90m= [39m[34;4mApp\Models\User[39;24m {#6234
+    [34mid[39m: [35m1[39m,
+    [34mroll[39m: [35m999999[39m,
+    [34mis_admin[39m: [35m1[39m,
+    [34mroll_verified_at[39m: [36mnull[39m,
+    #[33mpassword[39m: "[32m$2y$10$8mUa/ravSTB07ZlYdJ76bulng2mF1S5Hg0ZsD3F3wuUFJHGmb/yz.[39m",
+    #[33mremember_token[39m: [36mnull[39m,
+    [34mcreated_at[39m: "[32m2025-10-16 09:47:58[39m",
+    [34mupdated_at[39m: "[32m2025-10-17 05:31:35[39m",
+  }
+
